@@ -1,0 +1,271 @@
+.container-01 ul li a{
+    list-style: none;
+    text-decoration: none;
+    color: black;
+}
+ul li{
+    list-style: none;
+    color: black;
+}
+.container-01 {
+    display: flex;
+    gap: 10px;
+    font-size: 20px;
+    justify-content: space-around ;
+    color: black;
+}
+.container-01 ul {
+   margin: 20px;
+    display: flex;
+    gap: 40px;
+    font-size: 20px;
+    justify-content: space-around ;
+    color: black;
+}
+.container-01 img{
+    margin: 10px;
+    text-align: center;
+    font-size: 50px;
+}
+/* Extra small devices (phones, 600px and down) */
+@media only screen and (max-width: 600px) {
+.container-01 {
+    
+    gap: 10px;
+    font-size: 20px;
+    justify-content:  ;
+    color: black;
+    flex-wrap: wrap;
+}
+.container-01 ul {
+   margin: 20px;
+    flex-wrap: wrap;
+    gap: 40px;
+    font-size: 20px;
+    justify-content: space-around ;
+    color: black;
+
+}
+
+
+
+
+
+
+
+}
+
+/* Small devices (portrait tablets and large phones, 600px and up) */
+@media only screen and (min-width: 600px) {
+    .container-01 {
+    
+    gap: 10px;
+    font-size: 20px;
+    justify-content:  ;
+    color: black;
+    flex-wrap: wrap;
+}
+.container-01 ul {
+   margin: 20px;
+    flex-wrap: wrap;
+    gap: 40px;
+    font-size: 20px;
+    justify-content: space-around ;
+    color: black;
+
+}
+
+}
+
+/* Medium devices (landscape tablets, 768px and up) */
+@media only screen and (min-width: 768px) {
+    .container-01 {
+    
+    gap: 10px;
+    font-size: 20px;
+    justify-content:  ;
+    color: black;
+    flex-wrap: wrap;
+}
+.container-01 ul {
+   margin: 20px;
+    flex-wrap: wrap;
+    gap: 40px;
+    font-size: 20px;
+    justify-content: space-around ;
+    color: black;
+
+}
+
+}
+
+/* Large devices (laptops/desktops, 992px and up) */
+@media only screen and (min-width: 992px) {
+    .container-01 {
+    
+    gap: 10px;
+    font-size: 20px;
+    justify-content:  ;
+    color: black;
+    flex-wrap: wrap;
+}
+.container-01 ul {
+   margin: 20px;
+    flex-wrap: wrap;
+    gap: 40px;
+    font-size: 20px;
+    justify-content: space-around ;
+    color: black;
+
+}
+
+}
+
+/* Extra large devices (large laptops and desktops, 1200px and up) */
+@media only screen and (min-width: 1200px) {
+    .container-01 {
+    
+    gap: 10px;
+    font-size: 20px;
+    justify-content:  ;
+    color: black;
+    flex-wrap: wrap;
+}
+.container-01 ul {
+   margin: 20px;
+    flex-wrap: wrap;
+    gap: 40px;
+    font-size: 20px;
+    justify-content: space-around ;
+    color: black;
+
+}
+
+}
+.container-2 div p{
+    
+    color: gray;
+
+}
+.container-03 div h4{
+        font-size: 12px  ;
+}
+.container-03 div span{
+       font-size: 8px;
+}
+.container-03 p{
+    font-size: 4px;
+}
+.container-03 img{
+     text-align: center;
+}
+
+.container-05 h1{
+        
+        color: black;
+}
+.container-05 div{
+      text-align: center;
+      margin: 20px;
+}
+.container-05 p{
+      
+}
+.card img{
+      margin-left: 25px;
+      margin-right: 25px;
+      padding: 10px;
+}
+
+.card p{
+    font-size: 5px;
+}
+.container-06 h1{
+    font-size: 15px;
+    margin: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: black;
+}
+.container-08 h1{
+      font-size: px;
+}
+.container-08{
+    margin: ;
+}
+.container-06{
+    margin: 100px;
+}
+.container-07 div  i{
+    font-size: 50px;
+}
+.container-09{
+      padding: 20px;
+}
+.container-09 i{
+     font-size:40px;
+
+}
+.container-10{
+    text-decoration: none;
+}
+.container-2 h1{
+       
+       font-family: 'Times New Roman', Times, serif;
+    
+}
+.image img{
+      padding: 120px;
+      margin: 100px; 
+}
+.image .right{
+     margin: 80px;
+}
+
+.image h6{
+    font-size: 30px;
+}
+.image span{
+    font-size: 20px;
+}
+.image h1{
+     font-size: 50px;
+     font-family: 'Times New Roman', Times, serif;
+}
+.image i{
+    font-size: 50px;
+}
+.section-01{
+    font-size: 20px;
+}
+.section-01 .right-01{
+    padding: 100px;
+}
+.secction-01 h1{
+    color: black;
+}
+.container-08 p{
+    font-size: 4;
+}
+.my-element {
+  display: inline-block;
+  margin: 0 0.5rem;
+
+  animation: bounce; /* referring directly to the animation's @keyframe declaration */
+  animation-duration: 2s; /* don't forget to set a duration! */
+}
+:root {
+  --animate-delay: 4s;
+}
+
+/* All delay classes will take half the time to start */
+:root {
+  --animate-delay: 0.5s;
+}
+:root {
+  --animate-duration: 2s;
+}
+
+/* Only this element will take half the time to finish */
+.my-element {
+  --animate-duration: 0.5s;
+}

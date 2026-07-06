@@ -1,0 +1,11 @@
+.image{
+       transition: transform 0.1s ;
+       /* will-change: transform; */
+       /* backface-visibility: hidden; */
+}
+.navbar{
+       position: sticky;
+}
+.image :hover{
+       transform: scale(1.05)  ;
+}
